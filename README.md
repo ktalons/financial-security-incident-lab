@@ -1,4 +1,4 @@
-# Financial Security Incident Lab
+![Financial Security Incident Lab: account takeover and BEC, synthetic data](assets/financial-incident-lab-banner.png)
 
 [![License: MIT][license-badge]][license]
 [![Python 3][python-badge]][python]
@@ -142,10 +142,10 @@ This repository has no `CONTRIBUTING.md` or `SECURITY.md` of its own. Setup, com
 
 ## Follow along
 
-Project page: <https://ktalons.github.io/projects/financial-security-incident-lab/><br>
-Blog posts: <https://ktalons.github.io/blog/><br>
-Main site: <https://ktalons.github.io/><br>
-LinkedIn: <https://www.linkedin.com/in/ta1ons/>
+<img src="assets/financial-incident-lab-mark-64.png" width="20" align="top" alt=""> Project page: <https://ktalons.github.io/projects/financial-security-incident-lab/><br>
+<img src="assets/financial-incident-lab-mark-64.png" width="20" align="top" alt=""> Blog posts: <https://ktalons.github.io/blog/><br>
+<img src="assets/financial-incident-lab-mark-64.png" width="20" align="top" alt=""> Main site: <https://ktalons.github.io/><br>
+<img src="assets/financial-incident-lab-mark-64.png" width="20" align="top" alt=""> LinkedIn: <https://www.linkedin.com/in/ta1ons/>
 
 ## License
 

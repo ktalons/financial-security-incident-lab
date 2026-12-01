@@ -39,6 +39,10 @@ financial-security-incident-lab/
 │   ├── REPOSITORY.md
 │   └── detection-output.txt
 │
+├── assets/
+│   ├── financial-incident-lab-banner.png
+│   └── financial-incident-lab-mark-64.png
+│
 ├── screenshots/
 │   ├── generate_events.png
 │   ├── detect_incident.png
