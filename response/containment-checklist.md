@@ -1,5 +1,7 @@
 # Incident Containment Checklist
 
+The containment checklist for the synthetic incident: what was done, what to do next, and how recovery is gated.
+
 ## Incident
 
 **Type:** Account Takeover / Business Email Compromise  
@@ -107,3 +109,5 @@
 Containment should prioritize stopping unauthorized access while preserving enough evidence to determine the cause, scope, and potential business impact of the incident.
 
 Account recovery should not occur until authentication factors, active sessions, mailbox configuration, and related access have been reviewed.
+
+[Back to the documentation index](../docs/README.md)

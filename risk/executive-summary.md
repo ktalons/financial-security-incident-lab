@@ -1,5 +1,7 @@
 # Executive Risk Summary
 
+The executive risk summary for the synthetic incident, written for management.
+
 ## Summary
 
 A synthetic security investigation identified a high-confidence compromise of one employee account followed by activity consistent with business email compromise.
@@ -90,3 +92,5 @@ Residual risk remains until the organization confirms:
 - No sensitive information was exposed.
 - No fraudulent transactions occurred.
 - No additional persistence mechanisms exist.
+
+[Back to the documentation index](../docs/README.md)

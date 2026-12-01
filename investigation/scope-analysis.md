@@ -1,5 +1,7 @@
 # Incident Scope Analysis
 
+The scope analysis: whether the synthetic compromise is limited to one identity, and what telemetry would settle it.
+
 ## Objective
 
 Determine whether the simulated compromise is limited to one identity or represents broader compromise within the environment.
@@ -97,3 +99,5 @@ A real investigation would request:
 The current evidence supports a high-confidence account takeover affecting one user.
 
 > Further investigation would be required before declaring the incident fully contained or concluding that no additional identities, financial processes, or sensitive data were affected.
+
+[Back to the documentation index](../docs/README.md)

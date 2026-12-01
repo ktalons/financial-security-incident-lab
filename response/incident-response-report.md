@@ -1,5 +1,7 @@
 # Incident Response Report
 
+The incident response report for the synthetic account takeover and BEC incident, from initial access to lessons learned.
+
 ## Executive Summary
 
 The Financial Security Incident Lab identified a high-confidence synthetic account takeover and business email compromise scenario.
@@ -193,3 +195,5 @@ A single security event may not provide enough evidence to classify an incident 
 In this scenario, correlation between authentication abuse, successful access, mailbox manipulation, and payment-related email activity provides significantly stronger evidence than any individual alert.
 
 Effective incident response therefore depends on both reliable telemetry and the ability to correlate activity across multiple security domains.
+
+[Back to the documentation index](../docs/README.md)

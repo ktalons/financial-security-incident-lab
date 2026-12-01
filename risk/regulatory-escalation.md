@@ -1,5 +1,7 @@
 # Regulatory Escalation Assessment
 
+A simulated regulatory-escalation assessment: how an analyst identifies reporting considerations and escalates them.
+
 ## Purpose
 
 This document demonstrates how a cybersecurity analyst may identify potential regulatory considerations and escalate them to the appropriate legal, compliance, risk, and management personnel.
@@ -98,3 +100,5 @@ The analyst's responsibility is to:
 6. Support authorized personnel with accurate incident information.
 
 <sub>*The analyst should not delay escalation while attempting to complete every aspect of the forensic investigation.</sub>
+
+[Back to the documentation index](../docs/README.md)
