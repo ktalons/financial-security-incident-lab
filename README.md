@@ -136,9 +136,11 @@ The mapping is intentionally limited to behavior directly supported by the synth
 
 </details>
 
-## Contributing and security
+## Archived
 
-This repository has no `CONTRIBUTING.md` or `SECURITY.md` of its own. Setup, commit rules, and private vulnerability reporting follow the account defaults at <https://github.com/ktalons/.github>.
+This project is finished and archived on GitHub as a read-only portfolio piece, so it does
+not take issues or pull requests. For questions or corrections, reach me through the
+[contact page](https://ktalons.github.io/contact/).
 
 ## Follow along
 
